@@ -13,15 +13,22 @@ body {
 /* استایل هدر و عکس جلد */
 .header {
   text-align: center;
-  background: linear-gradient(135deg, #1a4b8c, #2e6bb8);
-  color: #fff;
+  background: linear-gradient(135deg, #1e3b2e, #2e4a3a);
+  color: #c5e86c;
   padding: 25px;
   border-radius: 12px;
   margin-bottom: 20px;
 }
 .header h1 { font-size: 1.6rem; }
-.header h2 { font-size: 1rem; font-weight: 400; margin: 8px 0; }
-.designer { font-size: .95rem; background: #fff3; padding: 6px 12px; border-radius: 8px; display: inline-block; }
+.header h2 { font-size: 1rem; font-weight: 400; margin: 8px 0; color: #e2f0cb; }
+.designer { 
+  font-size: .95rem; 
+  background: #ffffff1a; 
+  color: #fff;
+  padding: 6px 12px; 
+  border-radius: 8px; 
+  display: inline-block; 
+}
 
 .cover-box { display: flex; justify-content: center; margin-bottom: 18px; }
 .cover-img { 
@@ -36,16 +43,17 @@ body {
 .cover-img:hover { transform: scale(1.05) rotate(-1deg); }
 
 /* استایل لیست فصل‌ها */
-.chapters h3 { margin-bottom: 12px; color: #1a4b8c; }
+.chapters h3 { margin-bottom: 12px; color: #1e3b2e; }
 #chapterList { display: grid; gap: 10px; }
 .chapter-card {
-  background: #fff; border-right: 5px solid #2e6bb8;
+  background: #fff; 
+  border-right: 5px solid #2e4a3a;
   border-radius: 10px; padding: 14px 16px;
   cursor: pointer; box-shadow: 0 2px 6px #0001;
   transition: transform .15s;
 }
 .chapter-card:hover { transform: translateX(-4px); }
-.chapter-card h4 { font-size: 1rem; color: #1a4b8c; }
+.chapter-card h4 { font-size: 1rem; color: #1e3b2e; }
 .chapter-card p { font-size: .85rem; color: #666; margin-top: 4px; }
 
 /* استایل دکمه‌های خانه و بازگشت */
@@ -55,18 +63,18 @@ body {
   cursor: pointer; font-family: inherit; font-size: .95rem;
   font-weight: 600; transition: .15s;
 }
-.btn-home { background: #1a4b8c; color: #fff; }
-.btn-home:hover { background: #143a6e; }
-.btn-back { background: #e0e7f0; color: #1a4b8c; }
-.btn-back:hover { background: #cfdaea; }
+.btn-home { background: #2e4a3a; color: #c5e86c; }
+.btn-home:hover { background: #1e3b2e; }
+.btn-back { background: #e8f0e8; color: #2e4a3a; }
+.btn-back:hover { background: #d4e4d4; }
 
 /* استایل متن آموزشی */
 .content-box {
   background: #fff; border-radius: 12px; padding: 20px;
   box-shadow: 0 2px 8px #0001; line-height: 1.9;
 }
-.content-box h2 { color: #1a4b8c; border-bottom: 2px solid #e0e7f0; padding-bottom: 8px; margin-bottom: 12px; }
-.content-box h3 { color: #2e6bb8; margin: 16px 0 8px; font-size: 1.05rem; }
+.content-box h2 { color: #1e3b2e; border-bottom: 2px solid #e8f0e8; padding-bottom: 8px; margin-bottom: 12px; }
+.content-box h3 { color: #2e4a3a; margin: 16px 0 8px; font-size: 1.05rem; }
 .content-box p { margin-bottom: 10px; text-align: justify; }
 .content-box ul { padding-right: 22px; margin-bottom: 12px; }
 .content-box li { margin-bottom: 6px; }
@@ -111,11 +119,11 @@ body {
 
 /* استایل نتیجه آزمون */
 .result-box { background: #fff; border-radius: 12px; padding: 20px; text-align: center; }
-.result-box h2 { color: #1a4b8c; margin-bottom: 10px; }
+.result-box h2 { color: #1e3b2e; margin-bottom: 10px; }
 .score { font-size: 2rem; color: #0e7a4b; font-weight: 800; }
 .retry-btn {
   margin-top: 15px; padding: 12px 25px;
-  background: #1a4b8c; color: #fff; border: none;
+  background: #2e4a3a; color: #c5e86c; border: none;
   border-radius: 8px; font-family: inherit; font-size: 1rem; cursor: pointer;
 }
 
@@ -123,8 +131,8 @@ body {
 footer {
   display: flex; flex-direction: column; align-items: center;
   justify-content: center; text-align: center;
-  padding: 14px; font-size: .8rem; color: #888;
-  background: #eef1f5; margin-top: auto;
+  padding: 14px; font-size: .8rem; color: #5a6b5a;
+  background: #e8f0e8; margin-top: auto;
 }
 footer .footer-logo { width: 45px; height: auto; border-radius: 6px; margin-bottom: 6px; opacity: .85; }
 
