@@ -50,7 +50,8 @@ function renderQuiz() {
     return;
   }
 
-  let html = `<h2 style="color:#1a4b8c;margin-bottom:15px;">آزمون سطح ${currentLevel}: ${currentChapter.title}</h2>`;
+  // تغییر رنگ تیتر آزمون به سبز تیره برای هماهنگی با تم
+  let html = `<h2 style="color:#1e3b2e;margin-bottom:15px;">آزمون سطح ${currentLevel}: ${currentChapter.title}</h2>`;
   html += `<p style="margin-bottom:15px;color:#666">${qs.length} سوال - گزینه صحیح را انتخاب کنید</p>`;
   
   qs.forEach((q, qi) => {
