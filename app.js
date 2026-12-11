@@ -27,14 +27,14 @@ function openChapter(id) {
       </div>
     </div>`;
   showPage('study');
-  history.push('home');
+  history.push('home'); // صفحه فعلی (خانه) را ذخیره می‌کنیم تا برگشت به آن ممکن باشد
 }
 
 function startQuiz(level) {
   currentLevel = level;
   renderQuiz();
   showPage('quiz');
-  history.push('study');
+  history.push('study'); // صفحه فعلی (مطالعه) را ذخیره می‌کنیم تا برگشت به آن ممکن باشد
 }
 
 function renderQuiz() {
@@ -50,7 +50,6 @@ function renderQuiz() {
     return;
   }
 
-  // تغییر رنگ تیتر آزمون به سبز تیره برای هماهنگی با تم
   let html = `<h2 style="color:#1e3b2e;margin-bottom:15px;">آزمون سطح ${currentLevel}: ${currentChapter.title}</h2>`;
   html += `<p style="margin-bottom:15px;color:#666">${qs.length} سوال - گزینه صحیح را انتخاب کنید</p>`;
   
@@ -58,7 +57,6 @@ function renderQuiz() {
     html += `<div class="question" id="q${qi}">`;
     html += `<div class="q-text">${qi+1}. ${q.q}</div>`;
     
-    // Add Hint Button if exists
     if (q.hint) {
       html += `<div class="hint-btn" onclick="toggleHint(${qi})">💡 مشاهده توضیحات (راهنما)</div>`;
       html += `<div class="hint-box" id="hint${qi}" style="display:none;">${q.hint}</div>`;
@@ -129,15 +127,19 @@ function showPage(id) {
 
 function goHome() { 
   showPage('home'); 
-  history = []; 
+  history = []; // تاریخچه را پاک می‌کنیم
 }
 
 function goBack() {
-  history.pop();
-  const prev = history[history.length - 1] || 'home';
-  if (prev === 'study') showPage('study'); 
-  else if (prev === 'quiz') showPage('quiz');
-  else showPage('home');
+  // اگر تاریخچه خالی است، به خانه برگرد
+  if (history.length === 0) {
+    showPage('home');
+    return;
+  }
+  
+  // آخرین صفحه ذخیره شده را حذف و صفحه قبلی را نمایش بده
+  const prevPage = history.pop();
+  showPage(prevPage);
 }
 
 renderChapters();
