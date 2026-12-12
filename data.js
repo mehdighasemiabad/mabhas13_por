@@ -2855,5 +2855,4 @@ const chapters = [
     }
   ]
 } 
-  }
 ];
